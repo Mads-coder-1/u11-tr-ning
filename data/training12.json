@@ -1,0 +1,2429 @@
+{
+  "version": "2026-11-15",
+  "team": "U11",
+  "session": 6,
+  "sessionTotal": 6,
+  "cardTitle": "U11 · TRÆNING 6 AF 6",
+  "focus": "Afleveringer og første berøring under pres",
+  "goals": [
+    "Afslutte blokken med kampnært spil: modtag under pres, og vælg hurtigt mellem at aflevere, drible og afslutte",
+    "Udnytte overtal med få berøringer – og skifte straks til pres, når bolden tabes",
+    "Bruge alt fra blokken – første berøring, afleveringer og kommunikation – i rigtige kampe med kåring til sidst"
+  ],
+  "coaches": [
+    {
+      "name": "Jacob",
+      "day": "Mandag",
+      "photo": null
+    },
+    {
+      "name": "Allan",
+      "day": "Mandag",
+      "photo": null
+    },
+    {
+      "name": "Mads",
+      "day": "Onsdag",
+      "photo": null
+    },
+    {
+      "name": "Lars",
+      "day": "Onsdag",
+      "photo": null
+    }
+  ],
+  "days": {
+    "man": {
+      "label": "Mandag",
+      "coaches": "Jacob & Allan",
+      "default": [
+        "A",
+        "B"
+      ]
+    },
+    "ons": {
+      "label": "Onsdag",
+      "coaches": "Mads & Lars",
+      "default": [
+        "C",
+        "D"
+      ]
+    }
+  },
+  "warmup": {
+    "name": "Opvarmning: kongens bold, vælt og rejs og firkanter med jæger",
+    "purpose": "Sidste uge i blokken: mange boldberøringer, hovedet oppe og hurtige valg under pres fra første minut – og en direkte vej ind i dagens kampnære spil. Alle er aktive hele tiden.",
+    "duration": "15 min.",
+    "pitch": "Ét felt på ca. 20 × 20 m til de to første dele, derefter 3 firkanter à 10 × 10 m",
+    "players": "15 spillere – alle med bold i de to første dele, derefter 3 firkanter med 5 i hver (4 på keglerne, 1 i midten)",
+    "gear": "Ca. 24 kegler (gul og orange), 15 bolde, 3 veste til jægerne",
+    "phases": [
+      {
+        "time": "0–4 min.",
+        "title": "Kongens bold",
+        "text": "Alle 15 dribler med hver sin bold i feltet på ca. 20 × 20 m. Man skal beskytte sin egen bold og samtidig prøve at sparke de andres bolde ud af feltet. Ryger din bold ud, henter du den, laver ti hurtige tåberøringer uden for feltet og er straks med igen. Hvem har mistet bolden færrest gange efter tre minutter? Tegningen viser en spiller, der dribler væk med bolden, mens en anden jagter den.",
+        "focus": "Krop mellem modstander og bold – og hovedet oppe, så du ser, hvem der kommer.",
+        "diagram": {
+          "items": [
+            {
+              "t": "zone",
+              "u0": 0.1,
+              "v0": 0.16,
+              "u1": 0.9,
+              "v1": 0.9,
+              "c": "yellow",
+              "op": 0.16
+            },
+            {
+              "t": "cone",
+              "u": 0.1,
+              "v": 0.16,
+              "c": "yellow"
+            },
+            {
+              "t": "cone",
+              "u": 0.9,
+              "v": 0.16,
+              "c": "yellow"
+            },
+            {
+              "t": "cone",
+              "u": 0.1,
+              "v": 0.9,
+              "c": "yellow"
+            },
+            {
+              "t": "cone",
+              "u": 0.9,
+              "v": 0.9,
+              "c": "yellow"
+            },
+            {
+              "t": "dribble",
+              "n": 1,
+              "pts": [
+                [
+                  0.3,
+                  0.6
+                ],
+                [
+                  0.22,
+                  0.46
+                ],
+                [
+                  0.3,
+                  0.34
+                ]
+              ]
+            },
+            {
+              "t": "dribble",
+              "n": 2,
+              "pts": [
+                [
+                  0.42,
+                  0.72
+                ],
+                [
+                  0.34,
+                  0.58
+                ],
+                [
+                  0.32,
+                  0.46
+                ]
+              ],
+              "with": true
+            },
+            {
+              "t": "p",
+              "u": 0.3,
+              "v": 0.62,
+              "team": "blue",
+              "ball": true
+            },
+            {
+              "t": "p",
+              "u": 0.42,
+              "v": 0.74,
+              "team": "blue",
+              "ball": true
+            },
+            {
+              "t": "p",
+              "u": 0.7,
+              "v": 0.7,
+              "team": "blue",
+              "ball": true
+            },
+            {
+              "t": "p",
+              "u": 0.66,
+              "v": 0.32,
+              "team": "blue",
+              "ball": true
+            },
+            {
+              "t": "p",
+              "u": 0.5,
+              "v": 0.48,
+              "team": "blue",
+              "ball": true
+            },
+            {
+              "t": "p",
+              "u": 0.8,
+              "v": 0.5,
+              "team": "blue",
+              "ball": true
+            },
+            {
+              "t": "tag",
+              "u": 0.5,
+              "v": 0.99,
+              "text": "KONGENS BOLD · ALLE MED BOLD"
+            }
+          ]
+        }
+      },
+      {
+        "time": "4–8 min.",
+        "title": "Vælt og rejs",
+        "text": "Samme felt med 16 kegler spredt ud. Holdet deles i to: de blå vælter keglerne, de røde rejser dem igen – alle dribler med bold hele tiden, og man må kun røre en kegle, når bolden er ved foden. Efter 90 sekunder tæller træneren, hvor mange kegler der står, og holdene bytter opgave. Tegningen viser to blå, der dribler hen til hver sin kegle for at vælte den.",
+        "focus": "Hurtige små berøringer, når du nærmer dig keglen – og kig op efter den næste.",
+        "diagram": {
+          "items": [
+            {
+              "t": "zone",
+              "u0": 0.1,
+              "v0": 0.16,
+              "u1": 0.9,
+              "v1": 0.9,
+              "c": "yellow",
+              "op": 0.16
+            },
+            {
+              "t": "cone",
+              "u": 0.24,
+              "v": 0.3,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.5,
+              "v": 0.26,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.76,
+              "v": 0.3,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.34,
+              "v": 0.5,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.66,
+              "v": 0.5,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.24,
+              "v": 0.7,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.5,
+              "v": 0.74,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.76,
+              "v": 0.7,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.16,
+              "v": 0.22,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.38,
+              "v": 0.2,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.62,
+              "v": 0.2,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.84,
+              "v": 0.22,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.16,
+              "v": 0.56,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.84,
+              "v": 0.42,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.36,
+              "v": 0.84,
+              "c": "orange"
+            },
+            {
+              "t": "cone",
+              "u": 0.64,
+              "v": 0.84,
+              "c": "orange"
+            },
+            {
+              "t": "dribble",
+              "n": 1,
+              "pts": [
+                [
+                  0.4,
+                  0.84
+                ],
+                [
+                  0.3,
+                  0.78
+                ],
+                [
+                  0.25,
+                  0.72
+                ]
+              ]
+            },
+            {
+              "t": "dribble",
+              "n": 2,
+              "pts": [
+                [
+                  0.6,
+                  0.4
+                ],
+                [
+                  0.54,
+                  0.32
+                ],
+                [
+                  0.5,
+                  0.28
+                ]
+              ],
+              "with": true
+            },
+            {
+              "t": "p",
+              "u": 0.4,
+              "v": 0.86,
+              "team": "blue",
+              "ball": true
+            },
+            {
+              "t": "p",
+              "u": 0.6,
+              "v": 0.42,
+              "team": "blue",
+              "ball": true
+            },
+            {
+              "t": "p",
+              "u": 0.84,
+              "v": 0.6,
+              "team": "blue",
+              "ball": true
+            },
+            {
+              "t": "p",
+              "u": 0.16,
+              "v": 0.4,
+              "team": "red",
+              "ball": true
+            },
+            {
+              "t": "p",
+              "u": 0.44,
+              "v": 0.6,
+              "team": "red",
+              "ball": true
+            },
+            {
+              "t": "p",
+              "u": 0.84,
+              "v": 0.24,
+              "team": "red",
+              "ball": true
+            },
+            {
+              "t": "tag",
+              "u": 0.5,
+              "v": 0.99,
+              "text": "BLÅ VÆLTER · RØD REJSER · BYT EFTER 90 SEK."
+            }
+          ]
+        }
+      },
+      {
+        "time": "8–12 min.",
+        "title": "Firkant: spil via midten og byt",
+        "text": "Tre firkanter med fem i hver: fire spillere står ved hver sin kegle og én i midten. Bolden spilles fra en kegle ind til midten, og midterspilleren åbner kroppen og spiller videre til en anden kegle. Den, der spillede ind i midten, løber straks ind og bytter plads med midterspilleren, som løber ud til den ledige kegle. Højst to berøringer. Tegningen viser aflevering ind, aflevering ud og de to, der bytter plads.",
+        "focus": "Åbn kroppen, før bolden kommer – så første berøring peger mod den næste aflevering.",
+        "diagram": {
+          "items": [
+            {
+              "t": "cone",
+              "u": 0.2,
+              "v": 0.34,
+              "c": "yellow"
+            },
+            {
+              "t": "cone",
+              "u": 0.8,
+              "v": 0.34,
+              "c": "yellow"
+            },
+            {
+              "t": "cone",
+              "u": 0.8,
+              "v": 0.84,
+              "c": "yellow"
+            },
+            {
+              "t": "cone",
+              "u": 0.2,
+              "v": 0.84,
+              "c": "yellow"
+            },
+            {
+              "t": "pass",
+              "n": 1,
+              "pts": [
+                [
+                  0.22,
+                  0.36
+                ],
+                [
+                  0.48,
+                  0.56
+                ]
+              ]
+            },
+            {
+              "t": "pass",
+              "n": 2,
+              "pts": [
+                [
+                  0.52,
+                  0.56
+                ],
+                [
+                  0.78,
+                  0.37
+                ]
+              ]
+            },
+            {
+              "t": "run",
+              "n": 3,
+              "pts": [
+                [
+                  0.2,
+                  0.34
+                ],
+                [
+                  0.34,
+                  0.42
+                ],
+                [
+                  0.46,
+                  0.56
+                ]
+              ]
+            },
+            {
+              "t": "run",
+              "n": 4,
+              "pts": [
+                [
+                  0.5,
+                  0.6
+                ],
+                [
+                  0.32,
+                  0.5
+                ],
+                [
+                  0.2,
+                  0.36
+                ]
+              ],
+              "with": true
+            },
+            {
+              "t": "p",
+              "u": 0.2,
+              "v": 0.34,
+              "team": "blue",
+              "ball": true
+            },
+            {
+              "t": "p",
+              "u": 0.8,
+              "v": 0.34,
+              "team": "blue"
+            },
+            {
+              "t": "p",
+              "u": 0.8,
+              "v": 0.84,
+              "team": "blue"
+            },
+            {
+              "t": "p",
+              "u": 0.2,
+              "v": 0.84,
+              "team": "blue"
+            },
+            {
+              "t": "p",
+              "u": 0.5,
+              "v": 0.58,
+              "team": "blue"
+            },
+            {
+              "t": "tag",
+              "u": 0.5,
+              "v": 0.99,
+              "text": "SPIL VIA MIDTEN · DEN DER SPILLER IND, BYTTER"
+            }
+          ]
+        }
+      },
+      {
+        "time": "12–15 min.",
+        "title": "Firkant med jæger – frem mod dagens øvelser",
+        "text": "Samme tre firkanter, men midterspilleren er nu jæger og presser rigtigt. Fire afleveringer i træk, uden at jægeren rører bolden, giver firkanten et point. Vinder jægeren bolden og dribler den ud over en side af firkanten, får jægeren selv et point og bytter med den, der mistede bolden. Højst to berøringer. Tegningen viser tre afleveringer – den sidste på tværs gennem midten – mens jægeren løber efter bolden.",
+        "focus": "Aflever væk fra jægeren – og vind bolden tilbage med det samme, hvis du mister den.",
+        "diagram": {
+          "items": [
+            {
+              "t": "cone",
+              "u": 0.2,
+              "v": 0.34,
+              "c": "yellow"
+            },
+            {
+              "t": "cone",
+              "u": 0.8,
+              "v": 0.34,
+              "c": "yellow"
+            },
+            {
+              "t": "cone",
+              "u": 0.8,
+              "v": 0.84,
+              "c": "yellow"
+            },
+            {
+              "t": "cone",
+              "u": 0.2,
+              "v": 0.84,
+              "c": "yellow"
+            },
+            {
+              "t": "pass",
+              "n": 1,
+              "pts": [
+                [
+                  0.24,
+                  0.34
+                ],
+                [
+                  0.76,
+                  0.34
+                ]
+              ]
+            },
+            {
+              "t": "pass",
+              "n": 2,
+              "pts": [
+                [
+                  0.8,
+                  0.38
+                ],
+                [
+                  0.8,
+                  0.8
+                ]
+              ]
+            },
+            {
+              "t": "pass",
+              "n": 3,
+              "pts": [
+                [
+                  0.77,
+                  0.82
+                ],
+                [
+                  0.23,
+                  0.37
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "u": 0.2,
+              "v": 0.34,
+              "team": "blue",
+              "ball": true
+            },
+            {
+              "t": "p",
+              "u": 0.8,
+              "v": 0.34,
+              "team": "blue"
+            },
+            {
+              "t": "p",
+              "u": 0.8,
+              "v": 0.84,
+              "team": "blue"
+            },
+            {
+              "t": "p",
+              "u": 0.2,
+              "v": 0.84,
+              "team": "blue"
+            },
+            {
+              "t": "p",
+              "u": 0.5,
+              "v": 0.58,
+              "team": "red"
+            },
+            {
+              "t": "run",
+              "d": true,
+              "at": 1,
+              "pts": [
+                [
+                  0.5,
+                  0.58
+                ],
+                [
+                  0.64,
+                  0.42
+                ]
+              ]
+            },
+            {
+              "t": "run",
+              "d": true,
+              "at": 2,
+              "pts": [
+                [
+                  0.64,
+                  0.42
+                ],
+                [
+                  0.72,
+                  0.64
+                ]
+              ]
+            },
+            {
+              "t": "run",
+              "d": true,
+              "at": 3,
+              "pts": [
+                [
+                  0.72,
+                  0.64
+                ],
+                [
+                  0.56,
+                  0.6
+                ]
+              ]
+            },
+            {
+              "t": "tag",
+              "u": 0.5,
+              "v": 0.99,
+              "text": "JÆGER · 4 I TRÆK = POINT · JÆGER UD MED BOLDEN = POINT"
+            }
+          ]
+        }
+      }
+    ],
+    "say": {
+      "lines": [
+        "\"Alle med bold. Pas på din egen – og spark de andres ud. Hvem bliver konge?\"",
+        "\"Fire på keglerne, én i midten. Spil ind, spil ud – og den, der spiller ind, løber ind.\""
+      ],
+      "check": "\"Hvor skulle bolden hen, så jægeren ikke kunne nå den?\"",
+      "help": "Drible selv med i kongens bold, og tæl højt ned. Gå rundt mellem firkanterne, og ros dem, der åbner kroppen, før bolden kommer."
+    },
+    "flex": "Er I 12-14, så lav to firkanter à 6-7 (5-6 på keglerne og 1 i midten) eller tre firkanter à 4 med jægeren fra en af de andre. Er I 18, så brug tre firkanter à 6 med to jægere. Flyt ikke kegler midt i legen – luk en del af feltet i stedet.",
+    "unit": {
+      "ideal": 5,
+      "min": 4,
+      "word": "firkant",
+      "words": "firkanter",
+      "per": "4 på keglerne + 1 i midten",
+      "pitch": "10 × 10 m firkanter",
+      "dims": {
+        "w": "10 m",
+        "h": "10 m"
+      },
+      "rot": "midterspilleren skifter hvert minut"
+    }
+  },
+  "stations": {
+    "A": {
+      "name": "3 mod 3 med endezoner: Modtag i zonen",
+      "purpose": "Spille kamp i ligetal og time afleveringen, så makkeren kan modtage bolden under kontrol bag forsvaret – og skifte hurtigt fra angreb til forsvar, når bolden tabes.",
+      "pitch": "24 × 18 m bane med en endezone på 3 m i hver ende",
+      "players": "6 spillere (3 mod 3)",
+      "gear": "8 kegler til bane og zoner, 1 ekstra kegle ved midten af langsiden, bolde, veste i to farver",
+      "setup": "Bane på 24 × 18 m med en 3 m dyb endezone i hver ende. De blå scorer ved at aflevere til en medspiller, der løber ind i zonen i toppen og modtager bolden under kontrol der. De røde scorer i zonen i bunden. Ingen må stå og vente i zonen – man løber først ind, når bolden spilles. Efter et point får det andet hold bolden fra sin egen zone. Efter hver runde bytter holdene ende.",
+      "coaching": [
+        "Løb ind i zonen i samme øjeblik, bolden spilles – ikke før",
+        "Første berøring dræber bolden i zonen – så tæller det",
+        "Kig op, før du afleverer: hvem løber, og hvor er hullet?",
+        "Tabt bold: den nærmeste presser, de andre løber hjem foran zonen"
+      ],
+      "say": {
+        "lines": [
+          "\"Tre mod tre. I scorer ved at modtage bolden under kontrol inde i zonen.\"",
+          "\"Nu: scorer I, skal scoreren røre keglen ved midten, før han er med igen – så de andre får tre mod to.\""
+        ],
+        "check": "\"Hvornår skulle løbet ind i zonen starte – og hvem så det?\"",
+        "help": "Stil dig ved midterkeglen på langsiden, og råb 'Kegle!', når scoreren skal røre den."
+      },
+      "flex": "En bane kører med 5, 6 eller 7. Med 5: 3 mod 2, og de to forsvarere skifter hver 2. minut. Med 7: tre mod tre og en joker, der altid spiller med dem, der har bolden. Med 10–12 børn laves to baner side om side.",
+      "unit": {
+        "ideal": 6,
+        "min": 5,
+        "per": "3 mod 3 med endezoner",
+        "pitch": "24 × 18 m med to endezoner",
+        "dims": {
+          "w": "18 m",
+          "h": "24 m"
+        },
+        "rot": "efter hver runde bytter holdene ende, og vinderne bytter modstander"
+      },
+      "variants": {
+        "harder": "Gør zonerne 1 m smallere, og giv hver spiller kun to berøringer.",
+        "easier": "Gør zonerne 1 m dybere, og lad den, der modtager i zonen, have to berøringer til at få kontrol."
+      },
+      "frame": "2 min. forklaring · 2 × 8 min. spil · 2 min. kåring",
+      "phases": [
+        {
+          "time": "2–10 min.",
+          "title": "Modtag i zonen",
+          "text": "Tre blå angriber zonen i toppen mod tre røde. Et point scores, når en blå modtager en aflevering inde i zonen og har bolden under kontrol. De røde presser rigtigt fra første berøring, og vinder de bolden, angriber de zonen i bunden. Tegningen viser et blåt angreb: aflevering til højre, makkeren i midten løber dybt ind i zonen, og aflevering til ham i zonen, mens de røde presser.",
+          "focus": "Afleveringen og løbet skal ske samtidig – så modtager du foran forsvaret.",
+          "rule": "Modtagning under kontrol i zonen: 1 point. Ingen må stå i zonen og vente.",
+          "diagram": {
+            "items": [
+              {
+                "t": "zone",
+                "u0": 0.06,
+                "v0": 0.03,
+                "u1": 0.94,
+                "v1": 0.13,
+                "c": "yellow",
+                "op": 0.16,
+                "label": "ZONE",
+                "lu": 0.7
+              },
+              {
+                "t": "zone",
+                "u0": 0.06,
+                "v0": 0.87,
+                "u1": 0.94,
+                "v1": 0.97,
+                "c": "orange",
+                "op": 0.16,
+                "label": "ZONE",
+                "lu": 0.7
+              },
+              {
+                "t": "cone",
+                "u": 0.06,
+                "v": 0.03,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.94,
+                "v": 0.03,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.06,
+                "v": 0.13,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.94,
+                "v": 0.13,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.06,
+                "v": 0.87,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.94,
+                "v": 0.87,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.06,
+                "v": 0.97,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.94,
+                "v": 0.97,
+                "c": "orange"
+              },
+              {
+                "t": "pass",
+                "n": 1,
+                "pts": [
+                  [
+                    0.3,
+                    0.72
+                  ],
+                  [
+                    0.7,
+                    0.64
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "n": 2,
+                "pts": [
+                  [
+                    0.5,
+                    0.78
+                  ],
+                  [
+                    0.44,
+                    0.5
+                  ],
+                  [
+                    0.38,
+                    0.1
+                  ]
+                ],
+                "with": true
+              },
+              {
+                "t": "pass",
+                "n": 3,
+                "pts": [
+                  [
+                    0.7,
+                    0.62
+                  ],
+                  [
+                    0.38,
+                    0.1
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "u": 0.3,
+                "v": 0.74,
+                "team": "blue",
+                "ball": true
+              },
+              {
+                "t": "p",
+                "u": 0.7,
+                "v": 0.66,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.8,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.36,
+                "v": 0.5,
+                "team": "red"
+              },
+              {
+                "t": "p",
+                "u": 0.64,
+                "v": 0.44,
+                "team": "red"
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.3,
+                "team": "red"
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.36,
+                    0.5
+                  ],
+                  [
+                    0.3,
+                    0.62
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.64,
+                    0.44
+                  ],
+                  [
+                    0.68,
+                    0.56
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 3,
+                "pts": [
+                  [
+                    0.5,
+                    0.3
+                  ],
+                  [
+                    0.42,
+                    0.16
+                  ]
+                ]
+              },
+              {
+                "t": "tag",
+                "u": 0.5,
+                "v": 0.99,
+                "text": "SCOR: MODTAG BOLDEN I ZONEN · 3 MOD 3"
+              }
+            ]
+          }
+        },
+        {
+          "time": "10–18 min.",
+          "title": "Scoreren rører keglen: 3 mod 2",
+          "text": "Samme bane og regler, men nu skal den, der scorer, løbe ud og røre keglen ved midten af langsiden, før vedkommende må være med igen. Så får det andet hold et kort overtal på 3 mod 2 – og skal udnytte det hurtigt. Tegningen viser, at de røde lige har scoret: én rød løber ud og rører midterkeglen, mens de blå angriber 3 mod 2 med dribling, et dybt løb i højre side og aflevering ind i zonen.",
+          "focus": "Overtal varer kun få sekunder – spil frem med det samme.",
+          "rule": "Scoreren skal røre midterkeglen, før han er med igen. Modtagning i zonen: 1 point.",
+          "diagram": {
+            "items": [
+              {
+                "t": "zone",
+                "u0": 0.06,
+                "v0": 0.03,
+                "u1": 0.94,
+                "v1": 0.13,
+                "c": "yellow",
+                "op": 0.16,
+                "label": "ZONE",
+                "lu": 0.7
+              },
+              {
+                "t": "zone",
+                "u0": 0.06,
+                "v0": 0.87,
+                "u1": 0.94,
+                "v1": 0.97,
+                "c": "orange",
+                "op": 0.16,
+                "label": "ZONE",
+                "lu": 0.7
+              },
+              {
+                "t": "cone",
+                "u": 0.06,
+                "v": 0.03,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.94,
+                "v": 0.03,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.06,
+                "v": 0.13,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.94,
+                "v": 0.13,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.06,
+                "v": 0.87,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.94,
+                "v": 0.87,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.06,
+                "v": 0.97,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.94,
+                "v": 0.97,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.98,
+                "v": 0.5,
+                "c": "yellow"
+              },
+              {
+                "t": "dribble",
+                "n": 1,
+                "pts": [
+                  [
+                    0.3,
+                    0.7
+                  ],
+                  [
+                    0.36,
+                    0.56
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "n": 2,
+                "pts": [
+                  [
+                    0.7,
+                    0.68
+                  ],
+                  [
+                    0.78,
+                    0.4
+                  ],
+                  [
+                    0.72,
+                    0.1
+                  ]
+                ],
+                "with": true
+              },
+              {
+                "t": "pass",
+                "n": 3,
+                "pts": [
+                  [
+                    0.36,
+                    0.54
+                  ],
+                  [
+                    0.72,
+                    0.1
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "u": 0.3,
+                "v": 0.72,
+                "team": "blue",
+                "ball": true
+              },
+              {
+                "t": "p",
+                "u": 0.7,
+                "v": 0.7,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.82,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.4,
+                "v": 0.44,
+                "team": "red"
+              },
+              {
+                "t": "p",
+                "u": 0.6,
+                "v": 0.36,
+                "team": "red"
+              },
+              {
+                "t": "p",
+                "u": 0.88,
+                "v": 0.66,
+                "team": "red",
+                "label": "KEGLE"
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.4,
+                    0.44
+                  ],
+                  [
+                    0.38,
+                    0.52
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.6,
+                    0.36
+                  ],
+                  [
+                    0.68,
+                    0.28
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.88,
+                    0.66
+                  ],
+                  [
+                    0.97,
+                    0.52
+                  ],
+                  [
+                    0.8,
+                    0.36
+                  ]
+                ]
+              },
+              {
+                "t": "tag",
+                "u": 0.5,
+                "v": 0.99,
+                "text": "RØD HAR SCORET: SCOREREN RØRER KEGLEN → 3 MOD 2"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "B": {
+      "name": "3 mod 2 med målmand: Udnyt overtallet",
+      "purpose": "Udnytte et overtal hurtigt med få berøringer og afslutte direkte – og opleve, at overtallet forsvinder, hvis man venter. Forsvarerne presser rigtigt og kontrer i to porte.",
+      "pitch": "20 × 22 m bane med mål og målmand i toppen og to kontraporte (2 m) i bundhjørnerne",
+      "players": "6 spillere (3 angribere, 2 forsvarere og målmand)",
+      "gear": "1 mål, 4 kegler til to porte, 4 kegler til banen, 1 kegle midt på baglinjen, bolde, veste i to farver",
+      "setup": "Bane på 20 × 22 m med mål og målmand i toppen og en port på 2 m i hvert bundhjørne. Tre blå starter med bolden i bunden mod to røde forsvarere. Vinder de røde bolden, scorer de ved at drible eller aflevere gennem en af bundportene. Går bolden ud, eller der er scoret, starter et nyt angreb med ny bold. Efter tre angreb rykkes en rolle: angriber → forsvarer → målmand → angriber.",
+      "coaching": [
+        "Spil hurtigt, mens I er tre mod to – hver ekstra berøring giver forsvaret tid",
+        "Den fri spiller skal stå, så bolden kan nå ham uden om forsvarerne",
+        "Afslut direkte, når bolden kommer – sigt efter hjørnerne",
+        "Forsvarere: den ene presser bolden, den anden dækker hullet midt imellem"
+      ],
+      "say": {
+        "lines": [
+          "\"Tre mod to. Mål direkte på første berøring tæller dobbelt. Vinder forsvaret bolden, scorer de i bundportene.\"",
+          "\"Nu skal starteren runde keglen bagved efter første aflevering – så er det kun to mod to et øjeblik.\""
+        ],
+        "check": "\"Hvem var den fri spiller – og kom bolden derhen hurtigt nok?\"",
+        "help": "Stil dig ved siden af målet, og råb 'Direkte!', når en afslutning på første berøring er muligt."
+      },
+      "flex": "En bane kører med 5, 6 eller 7. Med 5: 2 mod 2 med målmand. Med 6: som tegnet. Med 7: tre mod tre med målmand. Med 10–12 børn laves to baner side om side – flyt aldrig målet.",
+      "unit": {
+        "ideal": 6,
+        "min": 5,
+        "per": "3 mod 2 + målmand",
+        "pitch": "20 × 22 m med mål og to kontraporte",
+        "dims": {
+          "w": "20 m",
+          "h": "22 m"
+        },
+        "rot": "efter tre angreb: angriber → forsvarer → målmand → angriber"
+      },
+      "variants": {
+        "harder": "Gør banen 4 m smallere, og giv angriberne kun otte sekunder til at afslutte.",
+        "easier": "Gør banen 4 m bredere, og lad hvert angreb starte med en fri aflevering, før de røde må presse."
+      },
+      "frame": "2 min. forklaring · 2 × 8 min. spil · 2 min. kåring",
+      "phases": [
+        {
+          "time": "2–10 min.",
+          "title": "Direkte afslutning tæller dobbelt",
+          "text": "Tre blå angriber målet mod to røde forsvarere og en målmand. Forsvarerne presser rigtigt fra første berøring, og vinder de bolden, scorer de i en af de to bundporte. Mål tæller 1 point, men mål direkte på første berøring tæller 2. Tegningen viser aflevering ud til venstre, makkeren i højre side løber dybt, aflevering på tværs og direkte skud i mål.",
+          "focus": "Gør dig klar til at afslutte, før bolden kommer – så kan du skyde på første berøring.",
+          "rule": "Mål på første berøring: 2 point. Andet mål: 1 point. Rød kontra gennem en bundport: 1 point.",
+          "diagram": {
+            "items": [
+              {
+                "t": "goal",
+                "u": 0.5,
+                "v": 0,
+                "w": 0.34
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.04,
+                "team": "keeper"
+              },
+              {
+                "t": "gate",
+                "u": 0.2,
+                "v": 0.9,
+                "w": 0.16,
+                "c": "orange"
+              },
+              {
+                "t": "gate",
+                "u": 0.8,
+                "v": 0.9,
+                "w": 0.16,
+                "c": "orange"
+              },
+              {
+                "t": "pass",
+                "n": 1,
+                "pts": [
+                  [
+                    0.5,
+                    0.78
+                  ],
+                  [
+                    0.24,
+                    0.64
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "n": 2,
+                "pts": [
+                  [
+                    0.78,
+                    0.64
+                  ],
+                  [
+                    0.74,
+                    0.4
+                  ],
+                  [
+                    0.64,
+                    0.24
+                  ]
+                ],
+                "with": true
+              },
+              {
+                "t": "pass",
+                "n": 3,
+                "pts": [
+                  [
+                    0.24,
+                    0.62
+                  ],
+                  [
+                    0.64,
+                    0.24
+                  ]
+                ]
+              },
+              {
+                "t": "shot",
+                "n": 4,
+                "pts": [
+                  [
+                    0.64,
+                    0.22
+                  ],
+                  [
+                    0.58,
+                    0.06
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.8,
+                "team": "blue",
+                "ball": true
+              },
+              {
+                "t": "p",
+                "u": 0.22,
+                "v": 0.66,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.78,
+                "v": 0.66,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.4,
+                "v": 0.46,
+                "team": "red"
+              },
+              {
+                "t": "p",
+                "u": 0.62,
+                "v": 0.42,
+                "team": "red"
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.4,
+                    0.46
+                  ],
+                  [
+                    0.3,
+                    0.56
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 3,
+                "pts": [
+                  [
+                    0.62,
+                    0.42
+                  ],
+                  [
+                    0.64,
+                    0.3
+                  ]
+                ]
+              },
+              {
+                "t": "tag",
+                "u": 0.5,
+                "v": 0.99,
+                "text": "DIREKTE AFSLUTNING = 2 POINT · RØD KONTRA I BUNDPORTENE"
+              }
+            ]
+          }
+        },
+        {
+          "time": "10–18 min.",
+          "title": "Starteren runder keglen: 2 mod 2",
+          "text": "Samme bane og regler, men nu skal den blå, der starter med bolden, aflevere og derefter løbe rundt om keglen midt på baglinjen, før vedkommende må være med igen. Så er det kun 2 mod 2 et øjeblik, og de to andre skal spille hurtigt, før forsvaret lukker. Tegningen viser aflevering ud til venstre, starteren runder keglen, aflevering på tværs og skud, mens de røde presser.",
+          "focus": "Spil hurtigt fremad, før forsvaret får styr på det – og kom ind i spillet igen, når du har rundet keglen.",
+          "rule": "Starteren skal runde bundkeglen efter første aflevering. Mål: 1 point (direkte: 2). Rød kontra: 1 point.",
+          "diagram": {
+            "items": [
+              {
+                "t": "goal",
+                "u": 0.5,
+                "v": 0,
+                "w": 0.34
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.04,
+                "team": "keeper"
+              },
+              {
+                "t": "gate",
+                "u": 0.2,
+                "v": 0.9,
+                "w": 0.16,
+                "c": "orange"
+              },
+              {
+                "t": "gate",
+                "u": 0.8,
+                "v": 0.9,
+                "w": 0.16,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.5,
+                "v": 0.95,
+                "c": "yellow"
+              },
+              {
+                "t": "pass",
+                "n": 1,
+                "pts": [
+                  [
+                    0.5,
+                    0.78
+                  ],
+                  [
+                    0.24,
+                    0.64
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "n": 2,
+                "pts": [
+                  [
+                    0.5,
+                    0.82
+                  ],
+                  [
+                    0.56,
+                    0.95
+                  ],
+                  [
+                    0.44,
+                    0.96
+                  ],
+                  [
+                    0.42,
+                    0.76
+                  ]
+                ],
+                "with": true
+              },
+              {
+                "t": "pass",
+                "n": 3,
+                "pts": [
+                  [
+                    0.24,
+                    0.62
+                  ],
+                  [
+                    0.74,
+                    0.5
+                  ]
+                ]
+              },
+              {
+                "t": "shot",
+                "n": 4,
+                "pts": [
+                  [
+                    0.76,
+                    0.46
+                  ],
+                  [
+                    0.6,
+                    0.06
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.8,
+                "team": "blue",
+                "ball": true
+              },
+              {
+                "t": "p",
+                "u": 0.22,
+                "v": 0.66,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.76,
+                "v": 0.52,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.4,
+                "v": 0.46,
+                "team": "red"
+              },
+              {
+                "t": "p",
+                "u": 0.62,
+                "v": 0.42,
+                "team": "red"
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.4,
+                    0.46
+                  ],
+                  [
+                    0.3,
+                    0.56
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 3,
+                "pts": [
+                  [
+                    0.62,
+                    0.42
+                  ],
+                  [
+                    0.72,
+                    0.44
+                  ]
+                ]
+              },
+              {
+                "t": "tag",
+                "u": 0.5,
+                "v": 0.99,
+                "text": "STARTEREN RUNDER KEGLEN · 2 MOD 2 ET ØJEBLIK"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "C": {
+      "name": "4 mod 2 med parbytte: Hold bolden – og vind den tilbage",
+      "purpose": "Holde bolden under rigtigt pres med god første berøring og hurtige afleveringer – og skifte straks til forsvar, når ens par mister bolden.",
+      "pitch": "12 × 12 m firkant",
+      "players": "6 spillere (tre par: 4 mod 2)",
+      "gear": "4 kegler, 6-8 bolde ved siden af firkanten, veste i tre farver",
+      "setup": "Firkant på 12 × 12 m. Holdet deles i tre par med hver sin vestfarve. To par (fire spillere) holder bolden, det tredje par presser. Vinder forsvarerne bolden, eller spiller et par bolden ud, bliver det par, der mistede bolden, straks forsvarere, og spillet fortsætter med det samme med en ny bold fra siden. På tegningen er de fire med bolden blå og forsvarsparret rødt.",
+      "coaching": [
+        "Stil dig, så der er en fri linje mellem dig og bolden",
+        "Første berøring væk fra presset – ud mod den åbne side",
+        "Pres sammen: den ene går på bolden, den anden lukker den nærmeste aflevering",
+        "Mister dit par bolden, er I forsvarere med det samme – ingen pause"
+      ],
+      "say": {
+        "lines": [
+          "\"Fire mod to. Fem afleveringer i træk giver et point. Mister I bolden, er jeres par forsvarere.\"",
+          "\"Nu højst to berøringer – og en aflevering mellem de to forsvarere giver to point.\""
+        ],
+        "check": "\"Hvor skulle du stå for at være fri – og hvilken fod tog du imod med?\"",
+        "help": "Stå ved firkanten med ekstra bolde, og spil en ny ind med det samme, når en bold ryger ud. Tæl afleveringerne højt."
+      },
+      "flex": "En firkant kører med 5, 6 eller 7. Med 5: 3 mod 2, hvor den, der mister bolden, bytter med den forsvarer, der vandt den. Med 7: 4 mod 2 og en joker, der altid spiller med dem, der har bolden. Med 10–12 børn laves to firkanter side om side.",
+      "unit": {
+        "ideal": 6,
+        "min": 5,
+        "per": "4 mod 2 med parbytte",
+        "pitch": "12 × 12 m firkant",
+        "dims": {
+          "w": "12 m",
+          "h": "12 m"
+        },
+        "rot": "parret, der mister bolden, bliver straks forsvarere"
+      },
+      "variants": {
+        "harder": "Gør firkanten 10 × 10 m, eller kræv seks afleveringer i træk for et point.",
+        "easier": "Gør firkanten 14 × 14 m, eller lad fire afleveringer i træk give et point."
+      },
+      "frame": "2 min. forklaring · 2 × 8 min. spil · 2 min. kåring",
+      "phases": [
+        {
+          "time": "2–10 min.",
+          "title": "Fem i træk – og parbytte",
+          "text": "Fire blå holder bolden i firkanten mod to røde, der presser rigtigt. Fem afleveringer i træk giver et point. Vinder de røde bolden, eller ryger den ud, bliver det par, der mistede den, straks forsvarere. Tegningen viser tre afleveringer rundt i firkanten, mens de to røde løber efter bolden og presser.",
+          "focus": "Gør dig spilbar i tide – og tag imod bolden væk fra den nærmeste forsvarer.",
+          "rule": "5 afleveringer i træk: 1 point. Det par, der mister bolden, bliver forsvarere.",
+          "diagram": {
+            "items": [
+              {
+                "t": "zone",
+                "u0": 0.15,
+                "v0": 0.2,
+                "u1": 0.85,
+                "v1": 0.85,
+                "c": "yellow",
+                "op": 0.16
+              },
+              {
+                "t": "cone",
+                "u": 0.15,
+                "v": 0.2,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.85,
+                "v": 0.2,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.15,
+                "v": 0.85,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.85,
+                "v": 0.85,
+                "c": "yellow"
+              },
+              {
+                "t": "pass",
+                "n": 1,
+                "pts": [
+                  [
+                    0.5,
+                    0.78
+                  ],
+                  [
+                    0.22,
+                    0.52
+                  ]
+                ]
+              },
+              {
+                "t": "pass",
+                "n": 2,
+                "pts": [
+                  [
+                    0.22,
+                    0.48
+                  ],
+                  [
+                    0.48,
+                    0.27
+                  ]
+                ]
+              },
+              {
+                "t": "pass",
+                "n": 3,
+                "pts": [
+                  [
+                    0.52,
+                    0.27
+                  ],
+                  [
+                    0.78,
+                    0.48
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.8,
+                "team": "blue",
+                "ball": true
+              },
+              {
+                "t": "p",
+                "u": 0.2,
+                "v": 0.5,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.25,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.8,
+                "v": 0.5,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.42,
+                "v": 0.52,
+                "team": "red"
+              },
+              {
+                "t": "p",
+                "u": 0.6,
+                "v": 0.58,
+                "team": "red"
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.42,
+                    0.52
+                  ],
+                  [
+                    0.3,
+                    0.52
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 2,
+                "pts": [
+                  [
+                    0.6,
+                    0.58
+                  ],
+                  [
+                    0.52,
+                    0.4
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 3,
+                "pts": [
+                  [
+                    0.3,
+                    0.52
+                  ],
+                  [
+                    0.46,
+                    0.38
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 3,
+                "pts": [
+                  [
+                    0.52,
+                    0.4
+                  ],
+                  [
+                    0.68,
+                    0.46
+                  ]
+                ]
+              },
+              {
+                "t": "tag",
+                "u": 0.5,
+                "v": 0.99,
+                "text": "5 AFLEVERINGER I TRÆK = POINT · 4 MOD 2"
+              }
+            ]
+          }
+        },
+        {
+          "time": "10–18 min.",
+          "title": "To berøringer og splitaflevering",
+          "text": "Samme firkant og samme parbytte, men nu har hver spiller højst to berøringer, og en aflevering, der går mellem de to forsvarere, giver 2 point. Fem i træk giver stadig 1 point. Tegningen viser aflevering ud til højre, hvor begge røde presser – og så en splitaflevering mellem dem over til venstre.",
+          "focus": "Når to presser på samme side, er der et hul imellem dem – kig efter det.",
+          "rule": "Højst 2 berøringer. Splitaflevering mellem forsvarerne: 2 point. 5 i træk: 1 point.",
+          "diagram": {
+            "items": [
+              {
+                "t": "zone",
+                "u0": 0.15,
+                "v0": 0.2,
+                "u1": 0.85,
+                "v1": 0.85,
+                "c": "yellow",
+                "op": 0.16
+              },
+              {
+                "t": "cone",
+                "u": 0.15,
+                "v": 0.2,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.85,
+                "v": 0.2,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.15,
+                "v": 0.85,
+                "c": "yellow"
+              },
+              {
+                "t": "cone",
+                "u": 0.85,
+                "v": 0.85,
+                "c": "yellow"
+              },
+              {
+                "t": "pass",
+                "n": 1,
+                "pts": [
+                  [
+                    0.5,
+                    0.78
+                  ],
+                  [
+                    0.78,
+                    0.52
+                  ]
+                ]
+              },
+              {
+                "t": "pass",
+                "n": 2,
+                "pts": [
+                  [
+                    0.78,
+                    0.5
+                  ],
+                  [
+                    0.22,
+                    0.5
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.8,
+                "team": "blue",
+                "ball": true
+              },
+              {
+                "t": "p",
+                "u": 0.2,
+                "v": 0.5,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.25,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.8,
+                "v": 0.5,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.4,
+                "v": 0.4,
+                "team": "red"
+              },
+              {
+                "t": "p",
+                "u": 0.42,
+                "v": 0.62,
+                "team": "red"
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.4,
+                    0.4
+                  ],
+                  [
+                    0.62,
+                    0.42
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.42,
+                    0.62
+                  ],
+                  [
+                    0.62,
+                    0.6
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 2,
+                "pts": [
+                  [
+                    0.62,
+                    0.42
+                  ],
+                  [
+                    0.42,
+                    0.46
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 2,
+                "pts": [
+                  [
+                    0.62,
+                    0.6
+                  ],
+                  [
+                    0.42,
+                    0.56
+                  ]
+                ]
+              },
+              {
+                "t": "tag",
+                "u": 0.5,
+                "v": 0.99,
+                "text": "MAKS. 2 BERØRINGER · SPLIT MELLEM DE RØDE = 2 POINT"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "D": {
+      "name": "3 mod 3 med to små mål: Finalekampen",
+      "purpose": "Afslutte blokken med rigtig kamp: modtag under pres, spil hurtigt på modstanderens halvdel og skift straks mellem angreb og forsvar – og slut med guldmål-runder og en kåring.",
+      "pitch": "25 × 18 m bane med et lille mål i hver ende og en midterlinje (ingen målmænd)",
+      "players": "6 spillere (3 mod 3)",
+      "gear": "2 små mål, 6 kegler til bane og midterlinje, bolde ved midten af langsiden, veste i to farver",
+      "setup": "Bane på 25 × 18 m med et lille mål i hver ende og en midterlinje markeret med kegler på langsiderne. Tre blå mod tre røde, ingen målmænd. Blå scorer i målet i toppen, røde i målet i bunden. Træneren står ved midten af langsiden med bolde og spiller en ny bold ind, når bolden går ud. Efter hver runde bytter holdene ende.",
+      "coaching": [
+        "Kig op, før du modtager – så ved du, om du skal vende, aflevere eller skyde",
+        "På modstanderens halvdel går det stærkt: modtag og afslut",
+        "Tabt bold: pres straks som et hold – den nærmeste går først",
+        "Ros hinanden – det er finalen"
+      ],
+      "say": {
+        "lines": [
+          "\"Tre mod tre. På modstanderens halvdel har I højst to berøringer hver.\"",
+          "\"Nu er det guldmål: første mål vinder runden, og taberne får den nye bold.\""
+        ],
+        "check": "\"Hvor fik du bolden – og hvad gjorde du med din første berøring?\"",
+        "help": "Stå ved midten med boldene. Spil den nye bold hurtigt ind til det hold, der skal have den, og hold styr på stillingen højt."
+      },
+      "flex": "En bane kører med 5, 6 eller 7. Med 5: 3 mod 2, og de to forsvarere skifter hver runde. Med 7: tre mod tre og en joker, der altid spiller med dem, der har bolden. Med 10–12 børn laves to baner side om side, og vinderne mødes i en finale til sidst.",
+      "unit": {
+        "ideal": 6,
+        "min": 5,
+        "per": "3 mod 3 med to små mål",
+        "pitch": "25 × 18 m med to små mål",
+        "dims": {
+          "w": "18 m",
+          "h": "25 m"
+        },
+        "rot": "efter hver runde bytter holdene ende"
+      },
+      "variants": {
+        "harder": "Gør banen 4 m kortere, og giv hver spiller højst to berøringer på hele banen.",
+        "easier": "Gør banen 4 m længere, og lad tre berøringer være tilladt på modstanderens halvdel."
+      },
+      "frame": "2 min. forklaring · 2 × 8 min. spil · 2 min. kåring",
+      "phases": [
+        {
+          "time": "2–10 min.",
+          "title": "To berøringer på deres halvdel",
+          "text": "Tre blå angriber målet i toppen mod tre røde, der presser rigtigt. På egen halvdel må man røre bolden frit, men på modstanderens halvdel har hver spiller højst to berøringer. Vinder de røde bolden, angriber de målet i bunden. Tegningen viser et blåt angreb: aflevering inde på egen halvdel, makkeren i højre side løber over midten, aflevering til ham og skud på to berøringer.",
+          "focus": "Første berøring skal gøre dig klar til næste handling – modtag og afslut.",
+          "rule": "Højst 2 berøringer på modstanderens halvdel. Mål: 1 point.",
+          "diagram": {
+            "items": [
+              {
+                "t": "goal",
+                "u": 0.5,
+                "v": 0,
+                "w": 0.3,
+                "small": true
+              },
+              {
+                "t": "goal",
+                "u": 0.5,
+                "v": 0.97,
+                "w": 0.3,
+                "small": true
+              },
+              {
+                "t": "line",
+                "v": 0.5,
+                "label": "MIDTE"
+              },
+              {
+                "t": "cone",
+                "u": 0.06,
+                "v": 0.12,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.94,
+                "v": 0.12,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.06,
+                "v": 0.9,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.94,
+                "v": 0.9,
+                "c": "orange"
+              },
+              {
+                "t": "pass",
+                "n": 1,
+                "pts": [
+                  [
+                    0.3,
+                    0.68
+                  ],
+                  [
+                    0.55,
+                    0.6
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "n": 2,
+                "pts": [
+                  [
+                    0.78,
+                    0.6
+                  ],
+                  [
+                    0.8,
+                    0.36
+                  ]
+                ],
+                "with": true
+              },
+              {
+                "t": "pass",
+                "n": 3,
+                "pts": [
+                  [
+                    0.55,
+                    0.58
+                  ],
+                  [
+                    0.8,
+                    0.36
+                  ]
+                ]
+              },
+              {
+                "t": "shot",
+                "n": 4,
+                "pts": [
+                  [
+                    0.8,
+                    0.32
+                  ],
+                  [
+                    0.56,
+                    0.06
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "u": 0.3,
+                "v": 0.7,
+                "team": "blue",
+                "ball": true
+              },
+              {
+                "t": "p",
+                "u": 0.55,
+                "v": 0.62,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.78,
+                "v": 0.62,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.32,
+                "v": 0.4,
+                "team": "red"
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.3,
+                "team": "red"
+              },
+              {
+                "t": "p",
+                "u": 0.7,
+                "v": 0.44,
+                "team": "red"
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.5,
+                    0.3
+                  ],
+                  [
+                    0.52,
+                    0.46
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.7,
+                    0.44
+                  ],
+                  [
+                    0.74,
+                    0.42
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 3,
+                "pts": [
+                  [
+                    0.74,
+                    0.42
+                  ],
+                  [
+                    0.78,
+                    0.3
+                  ]
+                ]
+              },
+              {
+                "t": "tag",
+                "u": 0.5,
+                "v": 0.99,
+                "text": "MAKS. 2 BERØRINGER PÅ DERES HALVDEL · 3 MOD 3"
+              }
+            ]
+          }
+        },
+        {
+          "time": "10–18 min.",
+          "title": "Guldmål-runder",
+          "text": "Samme bane og regler, men nu spilles der guldmål: første mål vinder runden og giver 1 point. Efter målet løber alle tilbage på egen halvdel, og træneren spiller straks en ny bold ind til det hold, der tabte runden. Tegningen viser de blå med ny bold efter en tabt runde: dribling frem, makkeren i venstre side løber dybt, aflevering og skud, mens de røde presser.",
+          "focus": "Hver runde er en finale – pres med det samme, og afslut, når chancen er der.",
+          "rule": "Guldmål: første mål vinder runden (1 point). Ny bold til holdet, der tabte. Højst 2 berøringer på deres halvdel.",
+          "diagram": {
+            "items": [
+              {
+                "t": "goal",
+                "u": 0.5,
+                "v": 0,
+                "w": 0.3,
+                "small": true
+              },
+              {
+                "t": "goal",
+                "u": 0.5,
+                "v": 0.97,
+                "w": 0.3,
+                "small": true
+              },
+              {
+                "t": "line",
+                "v": 0.5,
+                "label": "MIDTE"
+              },
+              {
+                "t": "cone",
+                "u": 0.06,
+                "v": 0.12,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.94,
+                "v": 0.12,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.06,
+                "v": 0.9,
+                "c": "orange"
+              },
+              {
+                "t": "cone",
+                "u": 0.94,
+                "v": 0.9,
+                "c": "orange"
+              },
+              {
+                "t": "coach",
+                "u": 0.92,
+                "v": 0.76,
+                "say": "GULDMÅL!"
+              },
+              {
+                "t": "ball",
+                "u": 0.87,
+                "v": 0.8
+              },
+              {
+                "t": "dribble",
+                "n": 1,
+                "pts": [
+                  [
+                    0.5,
+                    0.8
+                  ],
+                  [
+                    0.48,
+                    0.62
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "n": 2,
+                "pts": [
+                  [
+                    0.22,
+                    0.58
+                  ],
+                  [
+                    0.24,
+                    0.34
+                  ]
+                ],
+                "with": true
+              },
+              {
+                "t": "pass",
+                "n": 3,
+                "pts": [
+                  [
+                    0.48,
+                    0.6
+                  ],
+                  [
+                    0.24,
+                    0.34
+                  ]
+                ]
+              },
+              {
+                "t": "shot",
+                "n": 4,
+                "pts": [
+                  [
+                    0.24,
+                    0.3
+                  ],
+                  [
+                    0.44,
+                    0.06
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.82,
+                "team": "blue",
+                "ball": true
+              },
+              {
+                "t": "p",
+                "u": 0.22,
+                "v": 0.6,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.76,
+                "v": 0.62,
+                "team": "blue"
+              },
+              {
+                "t": "p",
+                "u": 0.4,
+                "v": 0.42,
+                "team": "red"
+              },
+              {
+                "t": "p",
+                "u": 0.6,
+                "v": 0.36,
+                "team": "red"
+              },
+              {
+                "t": "p",
+                "u": 0.5,
+                "v": 0.22,
+                "team": "red"
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.4,
+                    0.42
+                  ],
+                  [
+                    0.46,
+                    0.54
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 1,
+                "pts": [
+                  [
+                    0.6,
+                    0.36
+                  ],
+                  [
+                    0.6,
+                    0.48
+                  ]
+                ]
+              },
+              {
+                "t": "run",
+                "d": true,
+                "at": 3,
+                "pts": [
+                  [
+                    0.5,
+                    0.22
+                  ],
+                  [
+                    0.32,
+                    0.24
+                  ]
+                ]
+              },
+              {
+                "t": "tag",
+                "u": 0.5,
+                "v": 0.99,
+                "text": "GULDMÅL · NY BOLD TIL HOLDET, DER TABTE"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
